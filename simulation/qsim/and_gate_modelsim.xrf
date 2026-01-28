@@ -1,0 +1,12 @@
+vendor_name = ModelSim
+source_file = 1, C:/est-hdl/and_gate.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/timing_p.vhd
+source_file = 1, C:/est-hdl/db/and_gate.cbx.xml
+design_name = and_gate
+instance = comp, \X~output , X~output, and_gate, 1
+instance = comp, \A~input , A~input, and_gate, 1
+instance = comp, \B~input , B~input, and_gate, 1
+instance = comp, \X~0 , X~0, and_gate, 1
